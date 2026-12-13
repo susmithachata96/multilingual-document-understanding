@@ -1,4 +1,4 @@
-﻿from pathlib import Path
+from pathlib import Path
 import tempfile
 
 from fastapi import FastAPI, File, HTTPException, UploadFile
@@ -84,7 +84,7 @@ async def extract_document(file: UploadFile = File(...)):
         expense_validation = None
 
         if classification.get("category") == "Expense Reimbursement":
-            expense_extraction = extract_expense_fields(result["text"])
+            expense_extraction = extract_expense_fields(result["text"], result.get("source_segments", []))
             expense_validation = validate_expense(expense_extraction)
 
         return {
@@ -113,6 +113,3 @@ async def extract_document(file: UploadFile = File(...)):
             Path(temporary_path).unlink()
 
         await file.close()
-
-
-
