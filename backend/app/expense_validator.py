@@ -55,6 +55,12 @@ def validate_expense(extraction_result, reference_date=None):
             "message": message,
             "severity": severity,
             "source_line": field.get("source_line"),
+            "source_text": field.get("source_text"),
+            "source_location": field.get("source_location"),
+            "processing_stage": "validation",
+            "attribution": "undetermined",
+            "origin_confirmed": False,
+            "review_required": True,
         })
 
     for field_name in REQUIRED_FIELDS:
