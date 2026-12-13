@@ -1,0 +1,79 @@
+{
+  "experiment": "TF-IDF and Logistic Regression baseline",
+  "dataset_samples": 80,
+  "training_samples": 60,
+  "testing_samples": 20,
+  "random_state": 42,
+  "accuracy": 0.95,
+  "classification_report": {
+    "Business Travel Request": {
+      "precision": 1.0,
+      "recall": 0.8,
+      "f1-score": 0.8888888888888888,
+      "support": 5.0
+    },
+    "Expense Reimbursement": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 5.0
+    },
+    "IT Access Request": {
+      "precision": 0.8333333333333334,
+      "recall": 1.0,
+      "f1-score": 0.9090909090909091,
+      "support": 5.0
+    },
+    "Leave Request": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 5.0
+    },
+    "accuracy": 0.95,
+    "macro avg": {
+      "precision": 0.9583333333333334,
+      "recall": 0.95,
+      "f1-score": 0.9494949494949495,
+      "support": 20.0
+    },
+    "weighted avg": {
+      "precision": 0.9583333333333334,
+      "recall": 0.95,
+      "f1-score": 0.9494949494949495,
+      "support": 20.0
+    }
+  },
+  "confusion_matrix": [
+    [
+      4,
+      0,
+      1,
+      0
+    ],
+    [
+      0,
+      5,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      5,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      5
+    ]
+  ],
+  "class_order": [
+    "Business Travel Request",
+    "Expense Reimbursement",
+    "IT Access Request",
+    "Leave Request"
+  ]
+}

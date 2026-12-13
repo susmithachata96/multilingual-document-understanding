@@ -5,3 +5,10 @@ __pycache__/
 .vscode/
 dist/
 node_modules/
+
+# Locally downloaded language identification models
+models/*.bin
+models/*.ftz
+
+# Temporary files
+*.tmp

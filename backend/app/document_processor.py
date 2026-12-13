@@ -1,0 +1,91 @@
+﻿from pathlib import Path
+
+from docx import Document
+from docx.document import Document as DocumentObject
+from docx.table import Table
+from docx.text.paragraph import Paragraph
+from docx.oxml.table import CT_Tbl
+from docx.oxml.text.paragraph import CT_P
+
+
+SUPPORTED_EXTENSIONS = {".pdf", ".docx"}
+
+
+def extract_pdf_text(file_path: str) -> str:
+    """Extract embedded text from a digital PDF."""
+    from pypdf import PdfReader
+
+    reader = PdfReader(file_path)
+
+    pages = []
+    for page_number, page in enumerate(reader.pages, start=1):
+        page_text = page.extract_text() or ""
+        pages.append(f"[Page {page_number}]\n{page_text}")
+
+    return "\n\n".join(pages).strip()
+
+
+def iter_document_blocks(document):
+    """Iterate through paragraphs and tables in document order."""
+    body = document.element.body
+
+    for child in body.iterchildren():
+        if isinstance(child, CT_P):
+            yield Paragraph(child, document)
+        elif isinstance(child, CT_Tbl):
+            yield Table(child, document)
+
+
+def extract_docx_text(file_path: str) -> str:
+    """Extract paragraphs and table contents from a DOCX document."""
+    document = Document(file_path)
+    content = []
+
+    for block in iter_document_blocks(document):
+        if isinstance(block, Paragraph):
+            paragraph_text = block.text.strip()
+            if paragraph_text:
+                content.append(paragraph_text)
+
+        elif isinstance(block, Table):
+            for row in block.rows:
+                cells = [
+                    cell.text.strip().replace("\n", " ")
+                    for cell in row.cells
+                ]
+                row_text = " | ".join(
+                    cell for cell in cells if cell
+                )
+                if row_text:
+                    content.append(row_text)
+
+    return "\n".join(content)
+
+
+def extract_text(file_path: str) -> dict:
+    """Extract text from a supported digital PDF or DOCX file."""
+    path = Path(file_path)
+
+    if not path.exists():
+        raise FileNotFoundError(f"File not found: {path}")
+
+    extension = path.suffix.lower()
+
+    if extension not in SUPPORTED_EXTENSIONS:
+        raise ValueError(
+            f"Unsupported file type: {extension}. "
+            "Only PDF and DOCX are supported."
+        )
+
+    if extension == ".pdf":
+        text = extract_pdf_text(str(path))
+    else:
+        text = extract_docx_text(str(path))
+
+    return {
+        "file_name": path.name,
+        "file_type": extension,
+        "text": text,
+        "character_count": len(text),
+        "is_empty": not bool(text.strip()),
+    }

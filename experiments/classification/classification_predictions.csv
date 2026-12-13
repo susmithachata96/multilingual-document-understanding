@@ -1,0 +1,21 @@
+﻿sample_id,actual_category,predicted_category,correct
+CLS024,IT Access Request,IT Access Request,True
+CLS057,Leave Request,Leave Request,True
+CLS068,Business Travel Request,IT Access Request,False
+CLS009,Expense Reimbursement,Expense Reimbursement,True
+CLS075,Business Travel Request,Business Travel Request,True
+CLS054,Leave Request,Leave Request,True
+CLS012,Expense Reimbursement,Expense Reimbursement,True
+CLS038,IT Access Request,IT Access Request,True
+CLS043,Leave Request,Leave Request,True
+CLS044,Leave Request,Leave Request,True
+CLS001,Expense Reimbursement,Expense Reimbursement,True
+CLS040,IT Access Request,IT Access Request,True
+CLS029,IT Access Request,IT Access Request,True
+CLS055,Leave Request,Leave Request,True
+CLS018,Expense Reimbursement,Expense Reimbursement,True
+CLS002,Expense Reimbursement,Expense Reimbursement,True
+CLS067,Business Travel Request,Business Travel Request,True
+CLS073,Business Travel Request,Business Travel Request,True
+CLS071,Business Travel Request,Business Travel Request,True
+CLS027,IT Access Request,IT Access Request,True

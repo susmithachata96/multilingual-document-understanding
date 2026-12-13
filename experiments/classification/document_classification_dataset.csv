@@ -1,0 +1,93 @@
+﻿sample_id,language,category,text
+CLS001,English,Expense Reimbursement,I request reimbursement for hotel accommodation paid during my client visit.
+CLS002,English,Expense Reimbursement,Please process my claim for office supplies purchased using personal funds.
+CLS003,English,Expense Reimbursement,Attached are receipts for meals purchased during the business trip.
+CLS004,English,Expense Reimbursement,I am submitting a claim for taxi fares incurred while visiting the branch.
+CLS005,English,Expense Reimbursement,Kindly reimburse the registration fee paid for the technical conference.
+CLS006,English,Expense Reimbursement,I request repayment for the stationery expenses incurred this month.
+CLS007,English,Expense Reimbursement,Please review my claim for airfare purchased for an official assignment.
+CLS008,English,Expense Reimbursement,I paid for equipment accessories and request reimbursement.
+CLS009,English,Expense Reimbursement,Attached is my expense claim for meals and local transportation.
+CLS010,English,Expense Reimbursement,Please refund the amount spent on approved business entertainment.
+CLS011,English,Expense Reimbursement,I am requesting repayment for accommodation during the official visit.
+CLS012,English,Expense Reimbursement,Kindly approve reimbursement for the software subscription purchased.
+CLS013,English,Expense Reimbursement,I submitted receipts for fuel expenses incurred during field work.
+CLS014,English,Expense Reimbursement,Please process my medical expense reimbursement claim.
+CLS015,English,Expense Reimbursement,I request reimbursement for the conference travel expenses.
+CLS016,English,Expense Reimbursement,Attached are invoices for office materials purchased personally.
+CLS017,English,Expense Reimbursement,Please reimburse the parking charges from my official visit.
+CLS018,English,Expense Reimbursement,I am submitting my monthly employee expense claim.
+CLS019,English,Expense Reimbursement,Kindly review the claim for client meeting refreshments.
+CLS020,English,Expense Reimbursement,I request repayment for the approved business trip expenses.
+CLS021,English,IT Access Request,Please grant me access to the employee management application.
+CLS022,English,IT Access Request,I need administrator permissions for the reporting system.
+CLS023,English,IT Access Request,Requesting access to the production database for my assigned duties.
+CLS024,English,IT Access Request,Please create a user account for the new inventory application.
+CLS025,English,IT Access Request,I require read access to the finance reporting dashboard.
+CLS026,English,IT Access Request,Kindly enable my access to the project management portal.
+CLS027,English,IT Access Request,Please assign the developer role to my application account.
+CLS028,English,IT Access Request,I need permission to access the testing environment.
+CLS029,English,IT Access Request,Requesting VPN access for remote development work.
+CLS030,English,IT Access Request,Please restore my account access to the internal portal.
+CLS031,English,IT Access Request,I require access to the customer support application.
+CLS032,English,IT Access Request,Kindly provide database read permissions for investigation.
+CLS033,English,IT Access Request,Please add me to the application security group.
+CLS034,English,IT Access Request,I need access to the source code repository.
+CLS035,English,IT Access Request,Requesting elevated permissions for deployment activities.
+CLS036,English,IT Access Request,Please enable access to the employee attendance system.
+CLS037,English,IT Access Request,I require a new account for the analytics platform.
+CLS038,English,IT Access Request,Kindly grant access to the document management system.
+CLS039,English,IT Access Request,Please change my existing application role to reviewer.
+CLS040,English,IT Access Request,I am requesting access to the internal testing portal.
+CLS041,English,Leave Request,I would like to apply for annual leave next week.
+CLS042,English,Leave Request,Please approve my sick leave for the next two days.
+CLS043,English,Leave Request,I request casual leave to attend a family function.
+CLS044,English,Leave Request,Kindly approve my maternity leave application.
+CLS045,English,Leave Request,I need one day of personal leave on Friday.
+CLS046,English,Leave Request,Please grant me medical leave as advised by my doctor.
+CLS047,English,Leave Request,I am applying for earned leave during the holidays.
+CLS048,English,Leave Request,Requesting leave for a family emergency.
+CLS049,English,Leave Request,Please approve my leave from Monday to Wednesday.
+CLS050,English,Leave Request,I would like to request unpaid leave for personal reasons.
+CLS051,English,Leave Request,Kindly approve my half-day leave application.
+CLS052,English,Leave Request,I need parental leave following the birth of my child.
+CLS053,English,Leave Request,Please consider my application for bereavement leave.
+CLS054,English,Leave Request,I am requesting annual leave for a planned vacation.
+CLS055,English,Leave Request,Please approve my sick leave extension.
+CLS056,English,Leave Request,I need two days off for a personal commitment.
+CLS057,English,Leave Request,Kindly process my compensatory leave request.
+CLS058,English,Leave Request,I request leave to attend a medical appointment.
+CLS059,English,Leave Request,Please approve my leave application for next month.
+CLS060,English,Leave Request,I would like to apply for emergency leave today.
+CLS061,English,Business Travel Request,I request approval to travel to Mumbai for a client meeting.
+CLS062,English,Business Travel Request,Please approve my official visit to the Delhi branch.
+CLS063,English,Business Travel Request,I need authorization for a business trip to Bengaluru.
+CLS064,English,Business Travel Request,Requesting travel approval for the annual company conference.
+CLS065,English,Business Travel Request,Please authorize my proposed visit to the regional office.
+CLS066,English,Business Travel Request,I plan to travel to Chennai for project implementation.
+CLS067,English,Business Travel Request,Kindly approve my overseas business trip to Singapore.
+CLS068,English,Business Travel Request,I request permission to visit the customer site in Pune.
+CLS069,English,Business Travel Request,Please approve travel arrangements for the vendor meeting.
+CLS070,English,Business Travel Request,I need authorization to attend a training programme abroad.
+CLS071,English,Business Travel Request,Requesting approval for a three-day business visit to Hyderabad.
+CLS072,English,Business Travel Request,Please authorize my travel to the headquarters for planning.
+CLS073,English,Business Travel Request,I propose a business trip to Kolkata for project review.
+CLS074,English,Business Travel Request,Kindly approve my official travel to the client location.
+CLS075,English,Business Travel Request,I request permission for travel to the regional conference.
+CLS076,English,Business Travel Request,Please approve my proposed visit to the supplier facility.
+CLS077,English,Business Travel Request,I need business travel authorization for an audit visit.
+CLS078,English,Business Travel Request,Requesting approval to attend the international technology summit.
+CLS079,English,Business Travel Request,Please authorize my trip to the branch for operational support.
+CLS080,English,Business Travel Request,I am submitting a travel request for the quarterly review.
+CLS081,English,Business Travel Request,I request permission to travel to Pune for an on-site customer meeting.
+CLS082,English,Business Travel Request,Please authorize my visit to the client office for project discussions.
+CLS083,English,Business Travel Request,I need approval to attend the regional planning meeting in person.
+CLS084,English,Business Travel Request,Kindly permit me to travel to the supplier location for an inspection.
+CLS085,English,Business Travel Request,Please approve my official journey to the branch for operational support.
+CLS086,English,Business Travel Request,I am seeking authorization for an overseas client visit.
+CLS087,English,IT Access Request,I request permission to access the customer management application.
+CLS088,English,IT Access Request,Please authorize my account to connect to the remote office network.
+CLS089,English,IT Access Request,I need approval for access to the project system from my workstation.
+CLS090,English,IT Access Request,Kindly permit my user account to access the supplier portal.
+CLS091,English,IT Access Request,Please grant authorization to use the branch reporting application.
+CLS092,English,IT Access Request,I am seeking access approval for the internal business platform.

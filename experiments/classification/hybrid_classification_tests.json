@@ -1,0 +1,31 @@
+{
+  "experiment": "Hybrid heading-based and ML classification",
+  "tests": [
+    {
+      "category": "Expense Reimbursement",
+      "method": "document_heading",
+      "result": "passed"
+    },
+    {
+      "category": "IT Access Request",
+      "method": "document_heading",
+      "result": "passed"
+    },
+    {
+      "category": "Leave Request",
+      "method": "document_heading",
+      "result": "passed"
+    },
+    {
+      "category": "Business Travel Request",
+      "method": "document_heading",
+      "result": "passed"
+    },
+    {
+      "category": "IT Access Request",
+      "method": "tfidf_logistic_regression",
+      "result": "passed"
+    }
+  ],
+  "note": "Five manually constructed functional tests; not a representative benchmark."
+}
