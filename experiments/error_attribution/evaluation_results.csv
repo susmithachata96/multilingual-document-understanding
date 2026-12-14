@@ -1,0 +1,4 @@
+sample_id,expected_attribution,observed_attribution,value_match,attribution_match
+EXP001,none,none,match,yes
+EXP002,extraction_error,extraction_error,mismatch,yes
+EXP003,undetermined,undetermined,not_comparable,yes

@@ -1,0 +1,4 @@
+﻿sample_id,document_id,language,document_category,field_name,source_text,expected_value,scenario_type,expected_attribution,reference_basis
+EXP001,DOC001,English,Expense Reimbursement,amount,Amount: INR 2500,2500,correct_extraction,none,synthetic_ground_truth
+EXP002,DOC002,English,Expense Reimbursement,amount,Amount: INR 1500,1500,controlled_extraction_error,extraction_error,synthetic_ground_truth
+EXP003,DOC003,English,Expense Reimbursement,amount,Amount: INR ABC,,malformed_source,undetermined,synthetic_ground_truth
