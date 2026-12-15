@@ -1,4 +1,4 @@
-﻿sample_id,language,expected,predicted,confidence,result,text_type
+﻿sample_id,language,expected,predicted,model_score,result,text_type
 LID001,English,en,en,0.797439,PASS,short_business
 LID002,Hindi,hi,hi,0.962825,PASS,short_business
 LID003,Telugu,te,te,1.000010,PASS,short_business

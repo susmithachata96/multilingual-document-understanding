@@ -44,9 +44,9 @@ def main():
     print("-" * 55)
 
     for language, sample in SAMPLES.items():
-        labels, probabilities = model.predict(sample["text"], k=3)
+        labels, scores = model.predict(sample["text"], k=3)
         predicted = labels[0].replace("__label__", "")
-        confidence = float(probabilities[0])
+        model_score = float(scores[0])
 
         passed = predicted == sample["expected"]
         correct += int(passed)
@@ -54,11 +54,11 @@ def main():
         print(f"\nLanguage: {language}")
         print(f"Expected: {sample['expected']}")
         print(f"Predicted: {predicted}")
-        print(f"Confidence: {confidence:.4f}")
+        print(f"Raw model score: {model_score:.6f}")
         print(f"Result: {'PASS' if passed else 'FAIL'}")
 
         print("Top three predictions:")
-        for label, probability in zip(labels, probabilities):
+        for label, probability in zip(labels, scores):
             print(
                 f"  {label.replace('__label__', '')}: "
                 f"{float(probability):.4f}"

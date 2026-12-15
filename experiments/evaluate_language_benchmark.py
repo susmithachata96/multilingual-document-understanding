@@ -31,9 +31,9 @@ def main():
         expected = sample["language_code"].strip()
         text = sample["text"].strip()
 
-        labels, probabilities = model.predict(text, k=3)
+        labels, scores = model.predict(text, k=3)
         predicted = labels[0].replace("__label__", "")
-        confidence = float(probabilities[0])
+        model_score = float(scores[0])
 
         passed = predicted == expected
         correct += int(passed)
@@ -48,7 +48,7 @@ def main():
             "language": language,
             "expected": expected,
             "predicted": predicted,
-            "confidence": f"{confidence:.6f}",
+            "model_score": f"{model_score:.6f}",
             "result": "PASS" if passed else "FAIL",
             "text_type": sample["text_type"]
         })
@@ -98,7 +98,7 @@ def main():
     ) as file:
         fieldnames = [
             "sample_id", "language", "expected",
-            "predicted", "confidence", "result", "text_type"
+            "predicted", "model_score", "result", "text_type"
         ]
         writer = csv.DictWriter(file, fieldnames=fieldnames)
         writer.writeheader()
