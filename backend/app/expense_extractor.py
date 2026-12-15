@@ -8,7 +8,7 @@ FIELD_PATTERNS = {
     "expense_date": r"Expense Date:\s*(.+)",
     "expense_category": r"Expense Category:\s*(.+)",
     "description": r"Description:\s*(.+)",
-    "amount": r"Amount:\s*([A-Z]{3})\s*([0-9]+(?:\.[0-9]{1,2})?)",
+    "amount": r"Amount:\s*(?:(INR|USD|EUR|GBP)\s*)?([₹€£$])?\s*((?:[0-9]{1,3}(?:,[0-9]{3})+|[0-9]+)(?:\.[0-9]{1,2})?)",
     "currency": r"Currency:\s*([A-Z]{3})",
     "payment_method": r"Payment Method:\s*(.+)",
 }
@@ -72,10 +72,24 @@ def extract_expense_fields(text: str, source_segments=None) -> dict:
             continue
 
         if field_name == "amount":
-            currency, amount = match.groups()
+            currency_code, currency_symbol, amount = match.groups()
+
+            symbol_currencies = {
+                "₹": "INR",
+                "€": "EUR",
+                "£": "GBP",
+                "$": "USD",
+            }
+
+            currency = (
+                currency_code.upper()
+                if currency_code
+                else symbol_currencies.get(currency_symbol)
+            )
+
             value = {
-                "currency": currency.upper(),
-                "amount": float(amount),
+                "currency": currency,
+                "amount": float(amount.replace(",", "")),
             }
         else:
             value = match.group(1).strip()

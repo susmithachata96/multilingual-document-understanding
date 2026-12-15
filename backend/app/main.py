@@ -7,6 +7,7 @@ from backend.app.document_processor import extract_text
 from backend.app.language_detector import identify_language
 from backend.app.document_classifier import classify_document
 from backend.app.expense_extractor import extract_expense_fields
+from backend.app.evidence_verifier import verify_amount_evidence
 from backend.app.expense_validator import validate_expense
 
 app = FastAPI(
@@ -82,10 +83,14 @@ async def extract_document(file: UploadFile = File(...)):
 
         expense_extraction = None
         expense_validation = None
+        expense_evidence_verification = None
 
         if classification.get("category") == "Expense Reimbursement":
             expense_extraction = extract_expense_fields(result["text"], result.get("source_segments", []))
             expense_validation = validate_expense(expense_extraction)
+            expense_evidence_verification = verify_amount_evidence(
+                expense_extraction.get("fields", {}).get("amount", {})
+            )
 
         return {
             "status": "success",
@@ -96,6 +101,7 @@ async def extract_document(file: UploadFile = File(...)):
                 "classification": classification,
                 "expense_extraction": expense_extraction,
                 "expense_validation": expense_validation,
+                "expense_evidence_verification": expense_evidence_verification,
             },
         }
 

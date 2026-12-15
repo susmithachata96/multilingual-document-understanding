@@ -1,0 +1,8 @@
+sample_id,field_name,scenario_type,extraction_status,validation_code,value_match,expected_attribution,observed_attribution,attribution_match
+EXP001,amount,correct_extraction,extracted,,match,none,none,yes
+EXP002,amount,controlled_extraction_error,extracted,,mismatch,extraction_error,extraction_error,yes
+EXP003,amount,malformed_source,malformed,FIELD_MALFORMED,not_comparable,undetermined,undetermined,yes
+EXP004,employee_id,missing_source_field,missing,REQUIRED_FIELD_MISSING,not_comparable,undetermined,undetermined,yes
+EXP005,amount,zero_amount,extracted,AMOUNT_NOT_POSITIVE,match,validation_issue,validation_issue,yes
+EXP006,currency_consistency,currency_mismatch,extracted,CURRENCY_MISMATCH,match,validation_issue,validation_issue,yes
+EXP007,expense_date,future_date,extracted,FUTURE_EXPENSE_DATE,match,validation_issue,validation_issue,yes

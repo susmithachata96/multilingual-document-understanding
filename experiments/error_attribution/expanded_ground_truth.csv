@@ -1,0 +1,8 @@
+﻿sample_id,field_name,source_text,expected_value,scenario_type,expected_attribution,reference_basis,validation_code
+EXP001,amount,Amount: INR 2500,2500,correct_extraction,none,independent_source_annotation,
+EXP002,amount,Amount: INR 1500,1500,controlled_extraction_error,extraction_error,independent_source_annotation,
+EXP003,amount,Amount: INR ABC,,malformed_source,undetermined,source_evidence_only,FIELD_MALFORMED
+EXP004,employee_id,, ,missing_source_field,undetermined,source_evidence_only,REQUIRED_FIELD_MISSING
+EXP005,amount,Amount: INR 0,0,zero_amount,validation_issue,independent_source_annotation,AMOUNT_NOT_POSITIVE
+EXP006,currency_consistency,Amount: INR 2500; Currency: USD,INR|USD,currency_mismatch,validation_issue,independent_source_annotation,CURRENCY_MISMATCH
+EXP007,expense_date,Expense Date: 20 December 2026,20 December 2026,future_date,validation_issue,independent_source_annotation,FUTURE_EXPENSE_DATE

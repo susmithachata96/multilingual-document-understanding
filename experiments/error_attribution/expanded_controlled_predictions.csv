@@ -1,0 +1,8 @@
+﻿sample_id,actual_extracted_value,extraction_status
+EXP001,2500.0,extracted
+EXP002,150.0,extracted
+EXP003,,malformed
+EXP004,,missing
+EXP005,0.0,extracted
+EXP006,INR|USD,extracted
+EXP007,20 December 2026,extracted

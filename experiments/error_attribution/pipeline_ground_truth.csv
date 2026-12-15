@@ -1,0 +1,8 @@
+﻿sample_id,field,expected_value,expected_status,expected_validation_codes
+PIPE001,amount,2500,extracted,
+PIPE002,amount,1500,extracted,
+PIPE003,amount,,malformed,FIELD_MALFORMED
+PIPE004,employee_id,,missing,REQUIRED_FIELD_MISSING
+PIPE005,amount,0,extracted,AMOUNT_NOT_POSITIVE
+PIPE006,currency,USD,extracted,CURRENCY_MISMATCH
+PIPE007,expense_date,20 December 2026,extracted,FUTURE_EXPENSE_DATE

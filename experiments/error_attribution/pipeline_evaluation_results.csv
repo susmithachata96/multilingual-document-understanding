@@ -1,0 +1,8 @@
+sample_id,scenario,field,extraction_status,actual_value,validation_codes,evidence_verification_status,evidence_review_required,value_match,expected_attribution,observed_attribution,attribution_match,application_attribution
+PIPE001,correct_extraction,amount,extracted,2500.0,,consistent,False,match,none,none,yes,no_finding
+PIPE002,controlled_extraction_error,amount,extracted,150.0,,mismatch,True,mismatch,extraction_error,extraction_error,yes,no_finding
+PIPE003,malformed_source,amount,malformed,,FIELD_MALFORMED,unverifiable,True,not_comparable,undetermined,undetermined,yes,undetermined
+PIPE004,missing_employee_id,employee_id,missing,,REQUIRED_FIELD_MISSING,not_applicable,False,not_comparable,undetermined,undetermined,yes,undetermined
+PIPE005,zero_amount,amount,extracted,0.0,AMOUNT_NOT_POSITIVE,consistent,False,match,validation_issue,validation_issue,yes,undetermined
+PIPE006,currency_mismatch,currency,extracted,USD,CURRENCY_MISMATCH,not_applicable,False,match,validation_issue,validation_issue,yes,undetermined
+PIPE007,future_expense_date,expense_date,extracted,20 December 2026,FUTURE_EXPENSE_DATE,not_applicable,False,match,validation_issue,validation_issue,yes,undetermined

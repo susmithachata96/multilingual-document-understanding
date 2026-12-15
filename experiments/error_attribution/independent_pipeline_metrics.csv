@@ -1,0 +1,8 @@
+sample_id,field,value_match,status_match,validation_match,detection_status
+PIPE001,amount,yes,yes,yes,no_discrepancy_detected
+PIPE002,amount,no,yes,yes,requires_manual_review
+PIPE003,amount,yes,yes,yes,reviewed_without_blame
+PIPE004,employee_id,yes,yes,yes,reviewed_without_blame
+PIPE005,amount,yes,yes,yes,reviewed_without_blame
+PIPE006,currency,yes,yes,yes,reviewed_without_blame
+PIPE007,expense_date,yes,yes,yes,reviewed_without_blame
