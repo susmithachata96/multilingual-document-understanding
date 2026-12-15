@@ -22,7 +22,11 @@ class TestNonExpenseAPIResponse(unittest.TestCase):
 
         with patch(
             "backend.app.main.identify_language",
-            return_value={"language": "English", "confidence": 1.0},
+            return_value={
+                "language_code": "en",
+                "model_score": 1.0,
+                "model": "fastText lid.176.ftz",
+            },
         ):
             response = client.post(
                 "/documents/extract",

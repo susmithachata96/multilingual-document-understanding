@@ -48,8 +48,9 @@ class TestEvidenceVerificationPDFAPI(unittest.TestCase):
     @patch("backend.app.main.identify_language")
     def upload_pdf(self, amount_line, mock_language, mock_classifier):
         mock_language.return_value = {
-            "language": "English",
-            "confidence": 1.0,
+            "language_code": "en",
+            "model_score": 1.0,
+            "model": "fastText lid.176.ftz",
         }
         mock_classifier.return_value = {
             "category": "Expense Reimbursement",
