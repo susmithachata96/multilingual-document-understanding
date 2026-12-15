@@ -1,0 +1,94 @@
+{
+  "experiment": "Reproduced improved TF-IDF Logistic Regression",
+  "dataset_samples": 92,
+  "training_samples": 72,
+  "testing_samples": 20,
+  "training_partition": "improved_train.csv",
+  "testing_partition": "baseline_test.csv",
+  "test_set_origin": "Original baseline holdout",
+  "model": {
+    "vectorizer": "TfidfVectorizer",
+    "ngram_range": [
+      1,
+      2
+    ],
+    "sublinear_tf": true,
+    "classifier": "LogisticRegression",
+    "max_iter": 1000,
+    "random_state": 42
+  },
+  "accuracy": 1.0,
+  "classification_report": {
+    "Business Travel Request": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 5.0
+    },
+    "Expense Reimbursement": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 5.0
+    },
+    "IT Access Request": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 5.0
+    },
+    "Leave Request": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 5.0
+    },
+    "accuracy": 1.0,
+    "macro avg": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 20.0
+    },
+    "weighted avg": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 20.0
+    }
+  },
+  "confusion_matrix": [
+    [
+      5,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      5,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      5,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      5
+    ]
+  ],
+  "class_order": [
+    "Business Travel Request",
+    "Expense Reimbursement",
+    "IT Access Request",
+    "Leave Request"
+  ],
+  "training_ids_sha256": "a69e6fc78104dd9e25f01e20465cd8dfeacafdea37c7b16ec248a88972c25b38",
+  "testing_ids_sha256": "85b5b7698a04984bae03e65400313e492373e31f7c3540680b287e13b4f685ae"
+}

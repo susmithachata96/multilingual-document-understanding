@@ -12,3 +12,5 @@ models/*.ftz
 
 # Temporary files
 *.tmp
+
+/experiments/classification/reproduced_improved_model.joblib
