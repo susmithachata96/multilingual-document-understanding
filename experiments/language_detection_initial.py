@@ -1,4 +1,4 @@
-﻿import fasttext
+import fasttext
 from pathlib import Path
 
 MODEL_PATH = Path("models/lid.176.ftz")
@@ -58,10 +58,10 @@ def main():
         print(f"Result: {'PASS' if passed else 'FAIL'}")
 
         print("Top three predictions:")
-        for label, probability in zip(labels, scores):
+        for label, score in zip(labels, scores):
             print(
                 f"  {label.replace('__label__', '')}: "
-                f"{float(probability):.4f}"
+                f"{float(score):.4f}"
             )
 
     print("\n" + "-" * 55)
