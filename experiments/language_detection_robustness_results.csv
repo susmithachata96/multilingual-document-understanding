@@ -1,0 +1,22 @@
+﻿sample_id,category,expected_language,predicted_language,model_score,top_three,text
+ROB001,native_short,hi,hi,0.708086,hi:0.708086;ne:0.079125;mr:0.073812,अनुरोध
+ROB002,native_short,hi,hi,0.765690,hi:0.765690;sa:0.146627;ne:0.040365,प्रतिपूर्ति
+ROB003,native_short,te,te,1.000050,te:1.000050;ba:0.000025;mk:0.000021,అభ్యర్థన
+ROB004,native_short,te,te,0.999270,te:0.999270;ba:0.000342;mk:0.000203,రీయింబర్స్‌మెంట్
+ROB005,transliteration,hi,eo,0.192762,eo:0.192762;tr:0.167439;id:0.090260,Karmachari ne yatra kharch ki pratipurti ke liye aavedan jama kiya.
+ROB006,transliteration,hi,la,0.161081,la:0.161081;pl:0.068739;jv:0.065258,Vibhag prabandhak ne anurodh ki samiksha ki.
+ROB007,transliteration,hi,eo,0.157611,eo:0.157611;es:0.099818;kw:0.096068,Mool raseed ko bhugtan ke pramaan ke roop mein joda gaya.
+ROB008,transliteration,hi,en,0.253093,en:0.253093;tl:0.130863;ug:0.049509,Karmachari ko vittiya application ka access chahiye.
+ROB009,transliteration,te,hu,0.171194,hu:0.171194;pl:0.101798;ms:0.073988,Udyogi prayana kharchula reimbursement kosam darakhastu samarpincharu.
+ROB010,transliteration,te,en,0.430860,en:0.430860;id:0.031556;ms:0.030619,Vibhaga manager abhyarthananu parisheelincharu.
+ROB011,transliteration,te,en,0.349771,en:0.349771;ro:0.103554;pt:0.037787,Asalu receipt nu payment proof ga attach chesaru.
+ROB012,transliteration,te,en,0.673822,en:0.673822;pt:0.098755;it:0.024478,Udyogiki financial application access avasaram.
+ROB013,mixed_script,,hi,0.468753,hi:0.468753;mr:0.256310;en:0.064431,The employee ने यात्रा खर्च की reimbursement request submitted.
+ROB014,mixed_script,,hi,0.674076,hi:0.674076;en:0.093964;mr:0.088709,Please review the कर्मचारी का reimbursement request.
+ROB015,mixed_script,,en,0.434111,en:0.434111;mr:0.170025;hi:0.129647,The विभाग manager approved the request.
+ROB016,mixed_script,,en,0.599460,en:0.599460;te:0.304688;gu:0.025155,The employee ఉద్యోగి submitted the expense request.
+ROB017,mixed_script,,te,0.898090,te:0.898090;en:0.073427;ba:0.005216,Please review the ప్రయాణ ఖర్చుల reimbursement request.
+ROB018,mixed_script,,te,0.954320,te:0.954320;en:0.035207;it:0.002022,The manager అభ్యర్థనను approved yesterday.
+ROB019,numeric_business,en,en,0.952348,en:0.952348;id:0.004164;ja:0.004149,Employee ID 1027543 submitted expense claim 45821 for INR 12500.
+ROB020,numeric_business,en,en,0.451822,en:0.451822;nl:0.068573;fr:0.038102,Request CR-2026-0198 requires approval before 2026-12-20.
+ROB021,numeric_business,en,en,0.997085,en:0.997085;de:0.000640;ru:0.000308,Invoice INV-2026-0045 was submitted for EUR 250.75.
